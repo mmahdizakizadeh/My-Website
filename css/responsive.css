@@ -161,6 +161,18 @@
     border-right: 0;
   }
 
+  .about-detail:nth-child(odd) {
+    border-left: 1px solid var(--border);
+  }
+
+  .about-detail:nth-child(even) {
+    border-right: none;
+  }
+
+  .about-detail:nth-child(n + 3) {
+    border-top: 1px solid var(--border);
+  }
+
   .about-detail:nth-child(n + 3) {
     border-top: 1px solid var(--border);
   }
@@ -406,20 +418,41 @@
   }
 
   .about-details {
+    grid-template-columns: 1fr;
     margin-top: 55px;
   }
 
   .about-detail {
-    padding: 20px 14px;
-    gap: 20px;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 22px 10px;
+    border-right: none;
+    border-left: none;
+    border-top: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .about-detail:first-child,
+  .about-detail:nth-child(odd) {
+    border-left: none;
+  }
+
+  .about-detail:last-child {
+    border-bottom: none;
+  }
+
+  .about-detail > div {
+    min-width: 0;
   }
 
   .about-detail h3 {
-    font-size: 13px;
+    font-size: 14px;
   }
 
   .about-detail p {
-    font-size: 10px;
+    font-size: 12px;
+    overflow-wrap: anywhere;
   }
 
   .about-journey {

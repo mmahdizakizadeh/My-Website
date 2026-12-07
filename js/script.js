@@ -119,7 +119,7 @@ if (header) {
 }
 
 const revealElements = document.querySelectorAll(
-  ".section-heading, .about-grid, .timeline-item, .project, .article, .contact-content",
+  ".section-heading, .about-grid, .about-details, .timeline-item, .project, .article, .contact-content",
 );
 
 revealElements.forEach((element) => {
