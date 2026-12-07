@@ -521,6 +521,24 @@ a:focus-visible {
   writing-mode: vertical-rl;
 }
 
+.statement {
+  padding: 120px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.statement h2 {
+  max-width: 1000px;
+  margin-top: 28px;
+  font-size: clamp(38px, 5.5vw, 76px);
+  line-height: 1.02;
+  letter-spacing: -0.05em;
+}
+
+.statement h2 span {
+  color: var(--muted);
+}
+
 .section {
   padding-top: 140px;
   padding-bottom: 140px;
@@ -543,27 +561,9 @@ a:focus-visible {
 
 .section-heading h2 {
   font-size: clamp(45px, 6vw, 82px);
-  line-height: 0.95;
-  letter-spacing: -0.055em;
-  font-weight: 600;
-}
-
-.statement {
-  padding: 120px 0;
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-}
-
-.statement h2 {
-  max-width: 1000px;
-  margin-top: 28px;
-  font-size: clamp(38px, 5.5vw, 76px);
   line-height: 1.02;
   letter-spacing: -0.05em;
-}
-
-.statement h2 span {
-  color: var(--muted);
+  font-weight: bold;
 }
 
 .about-grid {
@@ -579,6 +579,7 @@ a:focus-visible {
   width: 100%;
   font-size: clamp(20px, 2.2vw, 40px);
   letter-spacing: -0.06em;
+
   color: var(--text);
   opacity: 0.7;
   font-weight: 500;
