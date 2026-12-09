@@ -1,0 +1,311 @@
+(() => {
+  "use strict";
+
+  const translations = {
+    en: {
+      "page.title":
+        "MMahdi Zakizadeh — Front-End Developer, Engineer & Designer",
+      "meta.description":
+        "Mohammad Mahdi Zakizadeh — Front-End Developer, UI/UX Designer and Mechanical Engineer. Explore my projects, experience, articles and ideas at the intersection of design, code and engineering.",
+      "meta.title":
+        "MMahdi Zakizadeh — Front-End Developer, Engineer & Designer",
+      "meta.ogDescription":
+        "The personal portfolio of Mohammad Mahdi Zakizadeh, Front-End Developer, UI/UX Designer and Mechanical Engineer.",
+
+      "nav.about": "About",
+      "nav.experience": "Experience",
+      "nav.work": "Work",
+      "nav.articles": "Articles",
+      "nav.contact": "Contact",
+      "nav.primary": "Primary navigation",
+      "nav.open": "Open menu",
+
+      "hero.eyebrow": "Developer · Designer · Engineer",
+      "hero.title": "Building <em>,digital</em> experiences with purpose.",
+      "hero.description1":
+        "I’m <b>Mohammad Mahdi Zakizadeh</b>, a <b>Front-End Developer</b> who enjoys combining code, design and creativity. I’m interested in building user interfaces, solving problems, exploring algorithms and turning <b>ideas into engaging real-world experiences</b>.",
+      "hero.description2":
+        "Here you’ll find a collection of my ideas, creativity, <b>experiences and interests</b> shaped through building, learning and experimenting — from <b>UI/UX design</b> and creating digital experiences to approaching challenges with an <b>engineering mindset</b> and building practical solutions.",
+      "hero.description3":
+        "For me, coding is more than writing lines of instructions; it is a <b>tool for creating something that can be seen</b>, felt and experienced.",
+      "hero.button.work": "View my work",
+      "hero.button.contact": "Let's talk",
+      "hero.artLabel": "PERSONAL / 2026",
+
+      "statement.label": "Philosophy",
+      "statement.title":
+        "Curiosity lives at the intersection of <span>design, code and engineering</span>.",
+
+      "about.label": "About me",
+      "about.title": "A little about<br />myself.",
+      "about.intro1":
+        "I became interested in <strong>Front-End Development</strong> and fell in love with the world of web development.",
+      "about.intro2":
+        "I believe that great digital experiences are built through curiosity, continuous learning and attention to detail.",
+      "about.description1":
+        "I enjoy combining design and technology to create experiences that are both visually engaging and functional.",
+      "about.description2":
+        "My interests extend beyond web development into engineering, problem-solving and understanding how systems work.",
+      "about.skill1": "Front-End Development",
+      "about.skill1.description": "HTML · CSS · JavaScript · React",
+      "about.skill2": "UI/UX Design",
+      "about.skill2.description": "Interface Design · User Experience",
+      "about.skill3": "Mechanical Engineering",
+      "about.skill3.description": "Engineering Principles · Analysis",
+      "about.skill4": "Systems Thinking",
+      "about.skill4.description": "Problem Solving · Creative Thinking",
+      "about.journey.label": "My journey",
+      "about.journey.description":
+        "A continuous journey of learning, experimenting and building — driven by curiosity and the desire to turn ideas into meaningful experiences.",
+
+      "experience.label": "Experience",
+      "experience.title": "Learning, building<br />and moving forward.",
+      "experience.item1.title": "Front-End Development",
+      "experience.item1.description":
+        "Exploring modern web technologies and building responsive, interactive user interfaces.",
+      "experience.item2.title": "UI/UX Design",
+      "experience.item2.description":
+        "Learning to create clear, accessible and thoughtful digital experiences.",
+      "experience.item3.date": "Ongoing",
+      "experience.item3.title": "Mechanical Engineering",
+      "experience.item3.description":
+        "Developing an engineering mindset through technical learning, analysis and problem-solving.",
+
+      "projects.label": "Selected work",
+      "projects.title": "Things I'm<br />building.",
+      "projects.item1.title": "Interactive Web",
+      "projects.item1.category": "Front-End Development",
+      "projects.item1.aria": "View Interactive Web project",
+      "projects.item2.title": "Personal Interface",
+      "projects.item2.category": "UI/UX Design",
+      "projects.item2.aria": "View Personal Interface project",
+      "projects.item3.title": "Creative System",
+      "projects.item3.category": "Creative Development",
+      "projects.item3.aria": "View Creative System project",
+
+      "articles.label": "Journal",
+      "articles.title": "Notes, ideas<br />and observations.",
+      "articles.category1": "Design",
+      "articles.category2": "Development",
+      "articles.category3": "Engineering",
+      "articles.item1.title": "Why simple interfaces are harder to design",
+      "articles.item2.title": "What I learned from building small web projects",
+      "articles.item3.title": "Thinking in systems instead of isolated parts",
+
+      "contact.label": "Get in touch",
+      "contact.title": "Have an idea? <em>Let's make it real.</em>",
+      "contact.social": "Social media",
+      "contact.linkedin": "LinkedIn profile",
+
+      "footer.description": "Designed & built with intention.",
+      "footer.back": "Back to top",
+    },
+
+    fa: {
+      "page.title": "MMahdi Zakizadeh — توسعه‌دهنده فرانت‌اند، مهندس و طراح",
+      "meta.description":
+        "محمدمهدی ذکایی‌زاده — توسعه‌دهنده فرانت‌اند، طراح UI/UX و مهندس مکانیک. با پروژه‌ها، تجربیات، مقالات و ایده‌های من در نقطه تلاقی طراحی، کدنویسی و مهندسی آشنا شوید.",
+      "meta.title": "MMahdi Zakizadeh — توسعه‌دهنده فرانت‌اند، مهندس و طراح",
+      "meta.ogDescription":
+        "پورتفولیوی شخصی محمدمهدی ذکایی‌زاده، توسعه‌دهنده فرانت‌اند، طراح UI/UX و مهندس مکانیک.",
+
+      "nav.about": "درباره من",
+      "nav.experience": "سوابق",
+      "nav.work": "پروژه‌ها",
+      "nav.articles": "مقالات",
+      "nav.contact": "ارتباط",
+      "nav.primary": "ناوبری اصلی",
+      "nav.open": "باز کردن منو",
+
+      "hero.eyebrow": "توسعه‌دهنده · طراح · مهندس",
+      "hero.title": "خلق تجربه‌های <em>،دیجیتال</em> هدفمند.",
+      "hero.description1":
+        "من <b>محمدمهدی ذکایی‌زاده</b> هستم؛ یک <b>توسعه‌دهنده فرانت‌اند</b> که از ترکیب کدنویسی، طراحی و خلاقیت لذت می‌برد. به ساخت رابط‌های کاربری، حل مسئله، بررسی الگوریتم‌ها و تبدیل <b>ایده‌ها به تجربه‌هایی واقعی و جذاب</b> علاقه‌مندم.",
+      "hero.description2":
+        "اینجا مجموعه‌ای از ایده‌ها، خلاقیت‌ها، <b>تجربه‌ها و علاقه‌مندی‌های من</b> را پیدا می‌کنید؛ چیزهایی که در مسیر ساختن، یادگیری و تجربه‌کردن شکل گرفته‌اند؛ از <b>طراحی UI/UX</b> و خلق تجربه‌های دیجیتال تا روبه‌روشدن با مسائل با <b>نگرش مهندسی</b> و ساخت راهکارهای کاربردی.",
+      "hero.description3":
+        "برای من، کدنویسی فقط نوشتن چند خط دستور نیست؛ بلکه <b>ابزاری برای خلق چیزی است که می‌توان آن را دید</b>، احساس کرد و تجربه کرد.",
+      "hero.button.work": "مشاهده پروژه‌ها",
+      "hero.button.contact": "ارتباط با من",
+      "hero.artLabel": "شخصی / 2026",
+
+      "statement.label": "فلسفه",
+      "statement.title":
+        "کنجکاوی در نقطه تلاقی <span>طراحی، کدنویسی و مهندسی</span> شکل می‌گیرد.",
+
+      "about.label": "درباره من",
+      "about.title": "کمی درباره<br />من.",
+      "about.intro1":
+        "به <strong>توسعه فرانت‌اند</strong> علاقه‌مند شدم و به دنیای توسعه وب دل بستم.",
+      "about.intro2":
+        "باور دارم تجربه‌های دیجیتال ارزشمند با کنجکاوی، یادگیری مداوم و توجه به جزئیات شکل می‌گیرند.",
+      "about.description1":
+        "از ترکیب طراحی و فناوری برای خلق تجربه‌هایی کاربردی و از نظر بصری جذاب لذت می‌برم.",
+      "about.description2":
+        "علاقه‌مندی‌های من فراتر از توسعه وب است و مهندسی، حل مسئله و شناخت نحوه عملکرد سیستم‌ها را نیز در بر می‌گیرد.",
+      "about.skill1": "توسعه فرانت‌اند",
+      "about.skill1.description": "HTML · CSS · JavaScript · React",
+      "about.skill2": "طراحی UI/UX",
+      "about.skill2.description": "طراحی رابط کاربری · تجربه کاربری",
+      "about.skill3": "مهندسی مکانیک",
+      "about.skill3.description": "اصول مهندسی · تحلیل",
+      "about.skill4": "تفکر سیستمی",
+      "about.skill4.description": "حل مسئله · تفکر خلاق",
+      "about.journey.label": "مسیر من",
+      "about.journey.description":
+        "مسیر پیوسته‌ای از یادگیری، تجربه‌کردن و ساختن؛ مسیری که با کنجکاوی و اشتیاق به تبدیل ایده‌ها به تجربه‌هایی ارزشمند پیش می‌رود.",
+
+      "experience.label": "سوابق",
+      "experience.title": "در حال یادگیری،<br />ساختن و پیشرفت.",
+      "experience.item1.title": "توسعه فرانت‌اند",
+      "experience.item1.description":
+        "آشنایی با فناوری‌های مدرن وب و ساخت رابط‌های کاربری واکنش‌گرا و تعاملی.",
+      "experience.item2.title": "طراحی UI/UX",
+      "experience.item2.description":
+        "یادگیری طراحی تجربه‌های دیجیتال ساده، قابل‌دسترس و هدفمند.",
+      "experience.item3.date": "ادامه‌دار",
+      "experience.item3.title": "مهندسی مکانیک",
+      "experience.item3.description":
+        "پرورش نگرش مهندسی از طریق یادگیری مباحث فنی، تحلیل و حل مسئله.",
+
+      "projects.label": "پروژه‌های منتخب",
+      "projects.title": "چیزهایی که<br />در حال ساختشان هستم.",
+      "projects.item1.title": "وب تعاملی",
+      "projects.item1.category": "توسعه فرانت‌اند",
+      "projects.item1.aria": "مشاهده پروژه وب تعاملی",
+      "projects.item2.title": "رابط کاربری شخصی",
+      "projects.item2.category": "طراحی UI/UX",
+      "projects.item2.aria": "مشاهده پروژه رابط کاربری شخصی",
+      "projects.item3.title": "سیستم خلاقانه",
+      "projects.item3.category": "توسعه خلاقانه",
+      "projects.item3.aria": "مشاهده پروژه سیستم خلاقانه",
+
+      "articles.label": "یادداشت‌ها",
+      "articles.title": "یادداشت‌ها، ایده‌ها<br />و مشاهدات.",
+      "articles.category1": "طراحی",
+      "articles.category2": "توسعه",
+      "articles.category3": "مهندسی",
+      "articles.item1.title": "چرا طراحی رابط‌های ساده دشوارتر است؟",
+      "articles.item2.title": "از ساخت پروژه‌های کوچک وب چه آموختم؟",
+      "articles.item3.title": "تفکر سیستمی به‌جای نگاه به اجزای جداگانه",
+
+      "contact.label": "ارتباط با من",
+      "contact.title": "ایده‌ای داری؟ <em>بیا واقعی‌اش کنیم.</em>",
+      "contact.social": "شبکه‌های اجتماعی",
+      "contact.linkedin": "پروفایل لینکدین",
+
+      "footer.description": "با هدف و دقت طراحی و ساخته شده است.",
+      "footer.back": "بازگشت به بالا",
+    },
+  };
+
+  const STORAGE_KEY = "preferred-language";
+  const DEFAULT_LANGUAGE = "en";
+
+  const getText = (key, language) => {
+    return translations[language]?.[key] ?? translations.en[key] ?? key;
+  };
+
+  function setStoredLanguage(language) {
+    try {
+      localStorage.setItem(STORAGE_KEY, language);
+    } catch (error) {
+      return;
+    }
+  }
+
+  function getStoredLanguage() {
+    try {
+      return localStorage.getItem(STORAGE_KEY);
+    } catch (error) {
+      return null;
+    }
+  }
+
+  function applyLanguage(language) {
+    if (!translations[language]) return;
+
+    document.documentElement.lang = language;
+    document.documentElement.dir = language === "fa" ? "rtl" : "ltr";
+
+    document.querySelectorAll("[data-i18n]").forEach((element) => {
+      const key = element.dataset.i18n;
+      const value = getText(key, language);
+
+      if (value === key) return;
+
+      const textElement = element.querySelector("[data-i18n-text]");
+
+      if (textElement) {
+        textElement.textContent = value;
+      } else {
+        element.innerHTML = value;
+      }
+    });
+
+    document.querySelectorAll("[data-i18n-content]").forEach((element) => {
+      const key = element.dataset.i18nContent;
+      const value = getText(key, language);
+
+      if (value !== key) {
+        element.setAttribute("content", value);
+      }
+    });
+
+    document.querySelectorAll("[data-i18n-title]").forEach((element) => {
+      element.setAttribute(
+        "title",
+        getText(element.dataset.i18nTitle, language),
+      );
+    });
+
+    document.querySelectorAll("[data-i18n-aria]").forEach((element) => {
+      element.setAttribute(
+        "aria-label",
+        getText(element.dataset.i18nAria, language),
+      );
+    });
+
+    const languageButton = document.getElementById("languageToggle");
+
+    if (languageButton) {
+      languageButton.textContent = language === "en" ? "EN" : "FA";
+      languageButton.setAttribute(
+        "aria-label",
+        language === "en" ? "Switch to Persian" : "Switch to English",
+      );
+      languageButton.setAttribute(
+        "title",
+        language === "en" ? "Change language" : "تغییر زبان",
+      );
+    }
+
+    setStoredLanguage(language);
+  }
+
+  function initTranslation() {
+    const languageButton = document.getElementById("languageToggle");
+
+    if (!languageButton) return;
+
+    const savedLanguage = getStoredLanguage();
+    const initialLanguage = translations[savedLanguage]
+      ? savedLanguage
+      : DEFAULT_LANGUAGE;
+
+    applyLanguage(initialLanguage);
+
+    languageButton.addEventListener("click", () => {
+      const currentLanguage = document.documentElement.lang;
+      const nextLanguage = currentLanguage === "en" ? "fa" : "en";
+
+      applyLanguage(nextLanguage);
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initTranslation);
+  } else {
+    initTranslation();
+  }
+})();

@@ -5,16 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
+      data-i18n-content="meta.description"
       content="MMahdi Zakizadeh — Front-end Developer, UI/UX Designer and Mechanical Engineer. Explore my projects, experience, articles and ideas at the intersection of design, code and engineering."
     />
     <meta name="author" content="Mohammad Mahdi Zakizadeh" />
     <meta name="robots" content="index, follow" />
     <meta
       property="og:title"
+      data-i18n-content="meta.title"
       content="MMahdi Zakizadeh — Front-End Developer, Engineer & Designer"
     />
     <meta
       property="og:description"
+      data-i18n-content="meta.ogDescription"
       content="Personal portfolio of Mohammad Mahdi Zakizadeh, a front-end developer, designer and mechanical engineer."
     />
     <meta
@@ -27,13 +30,17 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
+      data-i18n-content="meta.title"
       content="MMahdi Zakizadeh — Front-End Developer, Engineer & Designer"
     />
     <meta
       name="twitter:description"
+      data-i18n-content="meta.ogDescription"
       content="Personal portfolio of Mohammad Mahdi Zakizadeh, a front-end developer, designer and mechanical engineer."
     />
-    <title>MMahdi Zakizadeh — Front-End Developer, Engineer & Designer</title>
+    <title data-i18n="page.title">
+      MMahdi Zakizadeh — Front-End Developer, Engineer & Designer
+    </title>
 
     <link
       rel="canonical"
@@ -91,17 +98,42 @@
 
   <body id="top">
     <header class="header" id="home">
-      <nav class="navbar" aria-label="Primary navigation">
+      <nav
+        class="navbar"
+        aria-label="Primary navigation"
+        data-i18n-aria="nav.primary"
+      >
         <a href="#top" class="logo" title="M Mahdi Zk">
           M Mahdi Zk
           <span aria-hidden="true">.</span>
         </a>
+
+        <ul class="nav-menu" id="navMenu">
+          <li>
+            <a href="#about" data-i18n="nav.about" title="About">About</a>
+          </li>
+          <li>
+            <a href="#experience" data-i18n="nav.experience">Experience</a>
+          </li>
+          <li>
+            <a href="#projects" data-i18n="nav.work">Work</a>
+          </li>
+          <li>
+            <a href="#articles" data-i18n="nav.articles">Articles</a>
+          </li>
+          <li>
+            <a href="#contact" title="Contact" data-i18n="nav.contact"
+              >Contact</a
+            >
+          </li>
+        </ul>
 
         <button
           class="menu-toggle"
           id="menuToggle"
           type="button"
           aria-label="Open navigation"
+          data-i18n-aria="nav.open"
           aria-expanded="false"
           aria-controls="navMenu"
         >
@@ -109,33 +141,28 @@
           <span aria-hidden="true"></span>
         </button>
 
-        <ul class="nav-menu" id="navMenu">
-          <li>
-            <a href="#about" title="About">About</a>
-          </li>
-          <li>
-            <a href="#experience">Experience</a>
-          </li>
-          <li>
-            <a href="#projects">Work</a>
-          </li>
-          <li>
-            <a href="#articles">Articles</a>
-          </li>
-          <li>
-            <a href="#contact" title="Contact">Contact</a>
-          </li>
-        </ul>
-        <button
-          class="theme-toggle"
-          id="themeToggle"
-          type="button"
-          aria-label="Switch to dark mode"
-          aria-pressed="false"
-          title="dark mode"
-        >
-          <span aria-hidden="true">◐</span>
-        </button>
+        <div class="nav-controls">
+          <button
+            class="theme-toggle language-toggle"
+            id="languageToggle"
+            type="button"
+            aria-label="Switch to Persian"
+            title="Change language"
+          >
+            EN
+          </button>
+
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            type="button"
+            aria-label="Switch to dark mode"
+            aria-pressed="false"
+            title="dark mode"
+          >
+            <span aria-hidden="true">◐</span>
+          </button>
+        </div>
       </nav>
     </header>
 
@@ -152,13 +179,15 @@
 
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-content">
-          <p class="eyebrow">Developer . Designer · Engineer</p>
-          <h2 id="hero-title">
+          <p class="eyebrow" data-i18n="hero.eyebrow">
+            Developer . Designer · Engineer
+          </p>
+          <h2 id="hero-title" data-i18n="hero.title">
             Building <em>,digital</em>
             experiences with purpose.
           </h2>
 
-          <p class="hero-description">
+          <p class="hero-description" data-i18n="hero.description1">
             I'm <b>Mohammad Mahdi Zakizadeh</b> ,I'm a
             <b>Front-End Developer</b> who enjoys combining code, design, and
             creativity. I'm passionate about building interfaces, solving
@@ -166,7 +195,7 @@
             <b>ideas into real and engaging</b> experiences.
           </p>
 
-          <p class="hero-description">
+          <p class="hero-description" data-i18n="hero.description2">
             Here, you'll find a collection of my ideas, creativity,
             <b>experiences, and interests</b> — things that have taken shape
             throughout my journey of building, learning, and experimenting; from
@@ -175,19 +204,27 @@
             solutions.
           </p>
 
-          <p class="hero-description">
+          <p class="hero-description" data-i18n="hero.description3">
             To me, Code isn't just about writing lines of instructions; it's a
             <b>Tool for creating something that can be seen</b> , Felt, and
             Experienced.
           </p>
 
           <div class="hero-buttons">
-            <a href="#projects" class="button button-dark">
+            <a
+              href="#projects"
+              class="button button-dark"
+              data-i18n="hero.button.work"
+            >
               View my work
               <span aria-hidden="true">↗</span>
             </a>
 
-            <a href="#contact" class="simple-link">
+            <a
+              href="#contact"
+              class="simple-link"
+              data-i18n="hero.button.contact"
+            >
               Let's talk
               <span aria-hidden="true">→</span>
             </a>
@@ -202,14 +239,18 @@
             <span>M</span>
           </div>
           <div class="coordinates">35° 41' 02" N<br />51° 23' 44" E</div>
-          <div class="hero-label">PERSONAL / 2026</div>
+          <div class="hero-label" data-i18n="hero.artLabel">
+            PERSONAL / 2026
+          </div>
         </div>
       </section>
 
       <section class="statement" aria-labelledby="statement-title">
         <div class="container">
-          <p class="section-label">01 / Philosophy</p>
-          <h2 id="statement-title">
+          <p class="section-label" data-i18n="statement.label">
+            01 / Philosophy
+          </p>
+          <h2 id="statement-title" data-i18n="statement.title">
             Curiosity lives at the intersection of
             <span>design, code and engineering.</span>
           </h2>
@@ -222,32 +263,34 @@
         aria-labelledby="about-title"
       >
         <div class="section-heading">
-          <p class="section-label">02 / About me</p>
-          <h2 id="about-title">A little about<br />who I am.</h2>
+          <p class="section-label" data-i18n="about.label">02 / About me</p>
+          <h2 id="about-title" data-i18n="about.title">
+            A little about<br />who I am.
+          </h2>
         </div>
 
         <div class="about-grid">
           <div class="about-intro">
-            <p>
+            <p data-i18n="about.intro1">
               I'm Developed a passion for
               <strong> Front-End </strong>Development and fell in love with the
               world of web development.
             </p>
-            <p>
+            <p data-i18n="about.intro2">
               I'm eager to keep learning, work hard, and continue growing along
               this journey.
             </p>
           </div>
 
           <div class="about-content">
-            <p>
+            <p data-i18n="about.description1">
               I'm constantly learning, exploring, and discovering new concepts
               across this field. I enjoy designing and building web pages,
               shaping layouts, and creating intuitive user interfaces (UI) and
               meaningful user experiences (UX).
             </p>
 
-            <p>
+            <p data-i18n="about.description2">
               My interests lie at the intersection of visual design, front-end
               development, creativity, and an engineering mindset. I enjoy
               thoughtful details, clean interfaces, and solving problems through
@@ -260,40 +303,48 @@
           <li class="about-detail">
             <span class="about-detail-number">01</span>
             <div>
-              <h3>Front-End Development</h3>
-              <p>HTML · CSS · JavaScript · React</p>
+              <h3 data-i18n="about.skill1">Front-End Development</h3>
+              <p data-i18n="about.skill1.description">
+                HTML · CSS · JavaScript · React
+              </p>
             </div>
           </li>
 
           <li class="about-detail">
             <span class="about-detail-number">02</span>
             <div>
-              <h3>UI / UX Design</h3>
-              <p>Interface Design · User Experience</p>
+              <h3 data-i18n="about.skill2">UI / UX Design</h3>
+              <p data-i18n="about.skill2.description">
+                Interface Design · User Experience
+              </p>
             </div>
           </li>
 
           <li class="about-detail">
             <span class="about-detail-number">03</span>
             <div>
-              <h3>Engineering</h3>
-              <p>Mechanical Engineering</p>
+              <h3 data-i18n="about.skill3">Engineering</h3>
+              <p data-i18n="about.skill3.description">Mechanical Engineering</p>
             </div>
           </li>
 
           <li class="about-detail">
             <span class="about-detail-number">04</span>
             <div>
-              <h3>Systems & Problem Solving</h3>
-              <p>Systems Thinking · Problem Solving</p>
+              <h3 data-i18n="about.skill4">Systems & Problem Solving</h3>
+              <p data-i18n="about.skill4.description">
+                Systems Thinking · Problem Solving
+              </p>
             </div>
           </li>
         </ul>
 
         <div class="about-journey">
-          <span class="about-journey-label">A JOURNEY IN PROGRESS</span>
+          <span class="about-journey-label" data-i18n="about.journey.label"
+            >A JOURNEY IN PROGRESS</span
+          >
 
-          <p>
+          <p data-i18n="about.journey.description">
             This is more than just a portfolio. It's a space where you can
             follow my journey, explore real-world projects, and see how my
             skills evolve over time. I'll be sharing my experiences, lessons
@@ -309,16 +360,22 @@
       >
         <div class="section container">
           <div class="section-heading light">
-            <p class="section-label">03 / Experience</p>
-            <h2 id="experience-title">Learning,<br />building & evolving.</h2>
+            <p class="section-label" data-i18n="experience.label">
+              03 / Experience
+            </p>
+            <h2 id="experience-title" data-i18n="experience.title">
+              Learning,<br />building & evolving.
+            </h2>
           </div>
 
           <ol class="timeline">
             <li class="timeline-item">
               <time class="timeline-date" datetime="2026">2026 — Present</time>
               <div>
-                <h3>Front-end Development</h3>
-                <p>
+                <h3 data-i18n="experience.item1.title">
+                  Front-end Development
+                </h3>
+                <p data-i18n="experience.item1.description">
                   Building responsive interfaces and experimenting with
                   interaction, animation and modern web design.
                 </p>
@@ -328,8 +385,10 @@
             <li class="timeline-item">
               <time class="timeline-date" datetime="2025">2025 — 2026</time>
               <div>
-                <h3>Design & Web Projects</h3>
-                <p>
+                <h3 data-i18n="experience.item2.title">
+                  Design & Web Projects
+                </h3>
+                <p data-i18n="experience.item2.description">
                   Exploring UI design, personal websites, reusable components
                   and visual systems.
                 </p>
@@ -337,10 +396,12 @@
             </li>
 
             <li class="timeline-item">
-              <span class="timeline-date">Ongoing</span>
+              <span class="timeline-date" data-i18n="experience.item3.date"
+                >Ongoing</span
+              >
               <div>
-                <h3>Engineering Mindset</h3>
-                <p>
+                <h3 data-i18n="experience.item3.title">Engineering Mindset</h3>
+                <p data-i18n="experience.item3.description">
                   Connecting engineering, programming and creative problem
                   solving.
                 </p>
@@ -356,21 +417,31 @@
         aria-labelledby="projects-title"
       >
         <div class="section-heading">
-          <p class="section-label">04 / Selected work</p>
-          <h2 id="projects-title">Things I've<br />been building.</h2>
+          <p class="section-label" data-i18n="projects.label">
+            04 / Selected work
+          </p>
+          <h2 id="projects-title" data-i18n="projects.title">
+            Things I've<br />been building.
+          </h2>
         </div>
 
         <div class="projects-grid">
           <article class="project project-large">
-            <a href="#" aria-label="View Interactive Web project">
+            <a
+              href="#"
+              aria-label="View Interactive Web project"
+              data-i18n-aria="projects.item1.aria"
+            >
               <div class="project-image project-one" aria-hidden="true">
                 <span>01</span>
                 <div class="abstract-shape"></div>
               </div>
               <div class="project-info">
                 <div>
-                  <h3>Interactive Web</h3>
-                  <p>Front-end / Interaction</p>
+                  <h3 data-i18n="projects.item1.title">Interactive Web</h3>
+                  <p data-i18n="projects.item1.category">
+                    Front-end / Interaction
+                  </p>
                 </div>
                 <span class="project-arrow" aria-hidden="true">↗</span>
               </div>
@@ -378,15 +449,21 @@
           </article>
 
           <article class="project">
-            <a href="#" aria-label="View Personal Interface project">
+            <a
+              href="#"
+              aria-label="View Personal Interface project"
+              data-i18n-aria="projects.item2.aria"
+            >
               <div class="project-image project-two" aria-hidden="true">
                 <span>02</span>
                 <div class="abstract-circle"></div>
               </div>
               <div class="project-info">
                 <div>
-                  <h3>Personal Interface</h3>
-                  <p>UI / UX / Development</p>
+                  <h3 data-i18n="projects.item2.title">Personal Interface</h3>
+                  <p data-i18n="projects.item2.category">
+                    UI / UX / Development
+                  </p>
                 </div>
                 <span class="project-arrow" aria-hidden="true">↗</span>
               </div>
@@ -394,15 +471,19 @@
           </article>
 
           <article class="project">
-            <a href="#" aria-label="View Creative System project">
+            <a
+              href="#"
+              aria-label="View Creative System project"
+              data-i18n-aria="projects.item3.aria"
+            >
               <div class="project-image project-three" aria-hidden="true">
                 <span>03</span>
                 <div class="grid-shape"></div>
               </div>
               <div class="project-info">
                 <div>
-                  <h3>Creative System</h3>
-                  <p>Design / Experiment</p>
+                  <h3 data-i18n="projects.item3.title">Creative System</h3>
+                  <p data-i18n="projects.item3.category">Design / Experiment</p>
                 </div>
                 <span class="project-arrow" aria-hidden="true">↗</span>
               </div>
@@ -418,8 +499,10 @@
       >
         <div class="section container">
           <div class="section-heading">
-            <p class="section-label">05 / Journal</p>
-            <h2 id="articles-title">Notes, ideas<br />& observations.</h2>
+            <p class="section-label" data-i18n="articles.label">05 / Journal</p>
+            <h2 id="articles-title" data-i18n="articles.title">
+              Notes, ideas<br />& observations.
+            </h2>
           </div>
 
           <ul class="articles-list">
@@ -427,11 +510,13 @@
               <a href="#" class="article">
                 <span class="article-number" aria-hidden="true">01</span>
                 <div>
-                  <small
-                    >Design ·
+                  <small>
+                    <span data-i18n="articles.category1">Design</span> ·
                     <time datetime="2026-09-05">05 Sep 2026</time>
                   </small>
-                  <h3>Why simple interfaces are harder to design</h3>
+                  <h3 data-i18n="articles.item1.title">
+                    Why simple interfaces are harder to design
+                  </h3>
                 </div>
                 <span class="article-arrow" aria-hidden="true">↗</span>
               </a>
@@ -441,11 +526,13 @@
               <a href="#" class="article">
                 <span class="article-number" aria-hidden="true">02</span>
                 <div>
-                  <small
-                    >Development ·
+                  <small>
+                    <span data-i18n="articles.category2">Development</span> ·
                     <time datetime="2026-08-28">28 Aug 2026</time>
                   </small>
-                  <h3>What I learned from building small web projects</h3>
+                  <h3 data-i18n="articles.item2.title">
+                    What I learned from building small web projects
+                  </h3>
                 </div>
                 <span class="article-arrow" aria-hidden="true">↗</span>
               </a>
@@ -455,11 +542,13 @@
               <a href="#" class="article">
                 <span class="article-number" aria-hidden="true">03</span>
                 <div>
-                  <small
-                    >Engineering ·
+                  <small>
+                    <span data-i18n="articles.category3">Engineering</span> ·
                     <time datetime="2026-08-12">12 Aug 2026</time>
                   </small>
-                  <h3>Thinking in systems instead of isolated parts</h3>
+                  <h3 data-i18n="articles.item3.title">
+                    Thinking in systems instead of isolated parts
+                  </h3>
                 </div>
                 <span class="article-arrow" aria-hidden="true">↗</span>
               </a>
@@ -470,8 +559,10 @@
 
       <section class="contact" id="contact" aria-labelledby="contact-title">
         <div class="container contact-content">
-          <p class="section-label">06 / Contact</p>
-          <h2 id="contact-title">Have an idea? <em>Let's make it real.</em></h2>
+          <p class="section-label" data-i18n="contact.label">06 / Contact</p>
+          <h2 id="contact-title" data-i18n="contact.title">
+            Have an idea? <em>Let's make it real.</em>
+          </h2>
           <a
             href="mailto:m.mahdi.zakizadeh.1380@gmail.com"
             class="email"
@@ -482,7 +573,11 @@
             <span class="email-arrow" aria-hidden="true">↗</span>
           </a>
 
-          <nav class="social-links" aria-label="Social links">
+          <nav
+            class="social-links"
+            aria-label="Social links"
+            data-i18n-aria="contact.social"
+          >
             <ul>
               <li>
                 <a
@@ -493,7 +588,12 @@
                 >
               </li>
               <li>
-                <a href="#" aria-label="LinkedIn profile">LinkedIn</a>
+                <a
+                  href="#"
+                  aria-label="LinkedIn profile"
+                  data-i18n-aria="contact.linkedin"
+                  >LinkedIn</a
+                >
               </li>
               <li>
                 <a
@@ -522,10 +622,15 @@
 
     <footer class="footer container">
       <p>© 2026 Mohammad Mahdi Zakizadeh</p>
-      <p>Designed & built with intention.</p>
-      <a href="#top" class="footer-back" title="back button"> Back to top ↑ </a>
+      <p data-i18n="footer.description">Designed & built with intention.</p>
+
+      <a href="#top" class="footer-back" data-i18n="footer.back">
+        <span data-i18n-text>Back to top</span>
+        <span class="footer-back-arrow" aria-hidden="true">↑</span>
+      </a>
     </footer>
 
+    <script src="js/translations.js"></script>
     <script src="js/script.js"></script>
   </body>
 </html>
