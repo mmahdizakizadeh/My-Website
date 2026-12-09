@@ -258,6 +258,37 @@ a:focus-visible {
     color var(--transition);
 }
 
+.nav-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.language-toggle {
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.nav-controls .theme-toggle {
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+}
+
+.nav-controls .theme-toggle:active {
+  transform: scale(0.94);
+}
+
+@media (hover: hover) {
+  .nav-controls .theme-toggle:hover {
+    transform: translateY(-2px);
+  }
+}
+
 .menu-toggle {
   display: none;
   width: 45px;
@@ -380,7 +411,7 @@ a:focus-visible {
   display: inline-flex;
   align-items: center;
   gap: 30px;
-  padding: 16px 20px;
+  padding: 16px 21px;
   font-size: 12px;
   text-transform: uppercase;
   letter-spacing: 0.1em;
