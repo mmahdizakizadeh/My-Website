@@ -71,7 +71,7 @@ My-Website/
 │
 ├── js/
 │   └── script.js
-|   └── translate.js
+|   └── translation.js
 │
 └── img/
     └── icon/
