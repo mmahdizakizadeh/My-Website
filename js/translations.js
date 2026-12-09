@@ -21,7 +21,7 @@
       "nav.open": "Open menu",
 
       "hero.eyebrow": "Developer · Designer · Engineer",
-      "hero.title": "Building <em>,digital</em> experiences with purpose.",
+      "hero.title": "Building <em>digital</em> experiences with purpose.",
       "hero.description1":
         "I’m <b>Mohammad Mahdi Zakizadeh</b>, a <b>Front-End Developer</b> who enjoys combining code, design and creativity. I’m interested in building user interfaces, solving problems, exploring algorithms and turning <b>ideas into engaging real-world experiences</b>.",
       "hero.description2":
@@ -104,10 +104,10 @@
     fa: {
       "page.title": "MMahdi Zakizadeh — توسعه‌دهنده فرانت‌اند، مهندس و طراح",
       "meta.description":
-        "محمدمهدی ذکایی‌زاده — توسعه‌دهنده فرانت‌اند، طراح UI/UX و مهندس مکانیک. با پروژه‌ها، تجربیات، مقالات و ایده‌های من در نقطه تلاقی طراحی، کدنویسی و مهندسی آشنا شوید.",
+        "محمدمهدی زکی‌زاده — توسعه‌دهنده فرانت‌اند، طراح UI/UX و مهندس مکانیک. با پروژه‌ها، تجربیات، مقالات و ایده‌های من در نقطه تلاقی طراحی، کدنویسی و مهندسی آشنا شوید.",
       "meta.title": "MMahdi Zakizadeh — توسعه‌دهنده فرانت‌اند، مهندس و طراح",
       "meta.ogDescription":
-        "پورتفولیوی شخصی محمدمهدی ذکایی‌زاده، توسعه‌دهنده فرانت‌اند، طراح UI/UX و مهندس مکانیک.",
+        "پورتفولیوی شخصی محمدمهدی زکی‌زاده، توسعه‌دهنده فرانت‌اند، طراح UI/UX و مهندس مکانیک.",
 
       "nav.about": "درباره من",
       "nav.experience": "سوابق",
@@ -118,7 +118,7 @@
       "nav.open": "باز کردن منو",
 
       "hero.eyebrow": "توسعه‌دهنده · طراح · مهندس",
-      "hero.title": "خلق تجربه‌های <em>،دیجیتال</em> هدفمند.",
+      "hero.title": "خلق تجربه‌های <em>دیجیتال</em> هدفمند.",
       "hero.description1":
         "من <b>محمدمهدی ذکایی‌زاده</b> هستم؛ یک <b>توسعه‌دهنده فرانت‌اند</b> که از ترکیب کدنویسی، طراحی و خلاقیت لذت می‌برد. به ساخت رابط‌های کاربری، حل مسئله، بررسی الگوریتم‌ها و تبدیل <b>ایده‌ها به تجربه‌هایی واقعی و جذاب</b> علاقه‌مندم.",
       "hero.description2":
