@@ -13,7 +13,6 @@
 
   --text-hover: #a28d65;
   --text-active: #966f1e;
-  --text-shadow-active: #574f3f;
 
   --muted: #756b5e;
 
@@ -1020,12 +1019,8 @@ a:focus-visible {
 }
 
 .social-links a:active {
-  color: var(--text-active);
-  text-shadow: 2px 2px 10px var(--text-shadow-active);
-  transition:
-    color var(--transition-slow),
-    text-shadow var(--transition-slow);
-  transition-delay: 0.05s;
+  color: var(--text-active) !important;
+  transition: color var(--transition-fast);
 }
 
 .footer {
@@ -1053,12 +1048,8 @@ a:focus-visible {
 }
 
 .footer-back:active {
-  color: var(--text-active);
-  text-shadow: 2px 2px 10px var(--text-shadow-active);
-  transition:
-    color var(--transition-slow),
-    text-shadow var(--transition-slow);
-  transition-delay: 0.1s;
+  color: var(--text-active) !important;
+  transition: color var(--transition-fast);
 }
 
 .footer-back::after {
