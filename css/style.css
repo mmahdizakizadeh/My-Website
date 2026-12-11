@@ -5,14 +5,14 @@
   --surface: #e5dfd3;
 
   --text: #292724;
-  --secondary-text: #756b5e;
+  --secondary-text: #816d51;
 
   --accent: #a56850;
   --secondary-accent: #967b52;
   --soft-bronze: #b39b78;
 
-  --text-hover: #a28d65;
-  --text-active: #966f1e;
+  --text-hover: #5b503b;
+  --text-active: #a27721;
 
   --muted: #756b5e;
 
@@ -36,8 +36,8 @@
 
   --button-dark-bg: #5f5133;
   --button-dark-text: #f2f0eb;
-  --button-dark-active-bg: #7c6a43c9;
-  --button-dark-active-text: #5c4d2d;
+  --button-dark-active-bg: #72623e;
+  --button-dark-active-text: #ffff;
   --button-dark-shadow: #443d30;
 
   --dark-section: #8d774f88;
@@ -194,16 +194,15 @@ a:focus-visible {
   letter-spacing: -2px;
   transition:
     transform var(--transition-slow),
-    color var(--transition-slow);
-}
-
-.logo span {
-  color: var(--accent);
+    color var(--transition-fast);
 }
 
 .logo:active {
   color: var(--text-active);
-  transition: color var(--transition-fast);
+}
+
+.logo span {
+  color: var(--accent);
 }
 
 .nav-menu {
@@ -222,7 +221,7 @@ a:focus-visible {
   letter-spacing: 0.1em;
   transition:
     transform var(--transition-slow),
-    color var(--transition-slow);
+    color var(--transition-fast);
 }
 
 .nav-menu a::after {
@@ -281,12 +280,6 @@ a:focus-visible {
 
 .nav-controls .theme-toggle:active {
   transform: scale(0.94);
-}
-
-@media (hover: hover) {
-  .nav-controls .theme-toggle:hover {
-    transform: translateY(-2px);
-  }
 }
 
 .menu-toggle {
@@ -424,8 +417,8 @@ a:focus-visible {
 .button-dark {
   background: var(--button-dark-bg);
   color: var(--button-dark-text);
-  border-radius: 10px;
-  box-shadow: 0 0 10px 0.1px var(--button-dark-shadow);
+  border-radius: 16px;
+  box-shadow: 0 0 5px 0.05px var(--button-dark-shadow);
   font-size: large;
   transition:
     transform var(--transition-slow),
@@ -451,12 +444,8 @@ a:focus-visible {
 }
 
 .simple-link:active {
-  transition:
-    color var(--transition-fast),
-    border-color var(--transition-fast);
   color: var(--text-active) !important;
-  border-bottom: 1.5px solid var(--text-active);
-  text-shadow: var(--text-sh adow-active);
+  border-bottom: 1.5px solid var(--text-active) !important;
 }
 
 .simple-link span {
@@ -1074,13 +1063,12 @@ a:focus-visible {
   font-weight: 400;
   display: inline-block;
   transition:
-    transform var(--transition-slow),
-    color var(--transition-slow);
+    transform var(--transition),
+    color var(--transition-fast);
 }
 
 .footer-back:active {
   color: var(--text-active) !important;
-  transition: color var(--transition-fast);
 }
 
 .footer-back::after {
@@ -1126,6 +1114,10 @@ a:focus-visible {
     text-shadow: var(--my-name-color-hover);
   }
 
+  .nav-controls .theme-toggle:hover {
+    transform: translateY(-2px);
+  }
+
   .theme-toggle:hover {
     background-color: var(--dark-mode-button-bg-hover);
     color: var(--dark-mode-button-text-hover);
@@ -1133,13 +1125,12 @@ a:focus-visible {
 
   .button-dark:hover {
     transform: scale(1.02) translateY(-3px);
-    box-shadow: 0 0 10px 0.2px var(--button-dark-shadow);
   }
 
   .simple-link:hover {
     color: var(--text-hover);
     border-color: var(--text-hover);
-    transform: scale(1.12);
+    transform: scale(1.13);
   }
 
   .hero-circle span:hover {
