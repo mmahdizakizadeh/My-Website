@@ -72,7 +72,7 @@
         "Developing an engineering mindset through technical learning, analysis and problem-solving.",
 
       "projects.label": "Selected work",
-      "projects.title": "Things I'm<br />building.",
+      "projects.title": " Things I've<br />been building.",
       "projects.item1.title": "Interactive Web",
       "projects.item1.category": "Front-End Development",
       "projects.item1.aria": "View Interactive Web project",
@@ -107,7 +107,7 @@
         "محمدمهدی زکی ‌زاده — توسعه‌دهنده فرانت‌اند، طراح UI/UX و مهندس مکانیک. با پروژه‌ها، تجربیات، مقالات و ایده‌های من در نقطه تلاقی طراحی، کدنویسی و مهندسی آشنا شوید.",
       "meta.title": "MMahdi Zakizadeh — توسعه‌دهنده فرانت‌اند، مهندس و طراح",
       "meta.ogDescription":
-        "پورتفولیوی شخصی محمدمهدی زکی‌ زاده، توسعه‌دهنده فرانت‌اند، طراح UI/UX و مهندس مکانیک.",
+        "پورتفولیو شخصی محمدمهدی زکی‌ زاده، توسعه‌دهنده فرانت‌اند، طراح UI/UX و مهندس مکانیک.",
 
       "nav.about": "درباره من",
       "nav.experience": "سوابق",
