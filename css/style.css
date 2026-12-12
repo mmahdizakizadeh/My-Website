@@ -267,7 +267,7 @@ a:focus-visible {
 
 .language-toggle {
   font-family: "Inter", Arial, sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: 0.04em;
 }
@@ -510,14 +510,10 @@ a:focus-visible {
   color: var(--hero-circle-text);
   font-family: "Playfair Display", Georgia, serif;
   font-size: 42px;
+  cursor: pointer;
   transition:
     transform var(--transition-slow),
     color var(--transition);
-}
-
-.hero-circle span:active {
-  color: var(--text-active);
-  transform: scale(1.17) skew(-15deg);
 }
 
 .coordinates {
