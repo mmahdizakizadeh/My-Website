@@ -251,7 +251,7 @@ a:focus-visible {
   background: var(--dark-mode-button-bg);
   color: var(--dark-mode-button-text);
   cursor: pointer;
-  font-size: 30px;
+  font-size: 22px;
   transition:
     background-color var(--transition),
     color var(--transition);
