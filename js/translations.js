@@ -23,9 +23,9 @@
       "hero.eyebrow": "Developer · Designer · Engineer",
       "hero.title": "Building <em>digital</em> experiences with purpose.",
       "hero.description1":
-        "I’m <b>Mohammad Mahdi Zakizadeh</b>, a <b>Front-End Developer</b> who enjoys combining code, design and creativity. I’m interested in building user interfaces, solving problems, exploring algorithms and turning <b>ideas into engaging real-world experiences</b>.",
+        "I’m <b>Mohammad Mahdi Zakizadeh</b>, a passionate <b>Front-End Developer</b> who enjoys combining code, design and creativity. I have a strong interest in building interfaces, solvingproblems, exploring algorithms, and turning raw <b>ideas into real and engaging</b> digital experiences.",
       "hero.description2":
-        "Here you’ll find a collection of my ideas, creativity, <b>experiences and interests</b> shaped through building, learning and experimenting — from <b>UI/UX design</b> and creating digital experiences to approaching challenges with an <b>engineering mindset</b> and building practical solutions.",
+        "Here you’ll find a collection of my ideas, creativity, <b>experiences and interests</b>— all shaped by my journey of learning, building, and experimenting.  From <b>UI/UX Design</b> and creating meaningful digital experiences to approaching challenges with an <b>Engineering mindset</b> and turning ideas into practical solutions.",
       "hero.description3":
         "For me, coding is more than writing lines of instructions; it is a <b>tool for creating something that can be seen</b>, felt and experienced.",
       "hero.button.work": "View my work",
