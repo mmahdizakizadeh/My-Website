@@ -213,8 +213,8 @@ a:focus-visible {
 
 .logo {
   display: inline-block;
-  font-size: 30px;
-  font-weight: 700;
+  font-size: 32px;
+  font-weight: 800;
   letter-spacing: -2px;
   transition:
     transform var(--transition-slow),
@@ -1125,7 +1125,7 @@ a:focus-visible {
   }
 
   .logo:hover {
-    transform: scale(1.05);
+    transform: scale(1.08);
   }
 
   .my-name .first-name > em:hover,
