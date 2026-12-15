@@ -32,31 +32,31 @@
       "hero.button.contact": "Let's talk",
       "hero.artLabel": "PERSONAL / 2026",
 
-      "statement.label": "Philosophy",
+      "statement.label": "01 / Philosophy",
       "statement.title":
-        "Curiosity lives at the intersection of <span>design, code and engineering</span>.",
+        "Curiosity lives at the intersection of <span>design, code and engineering.</span>",
 
-      "about.label": "About me",
-      "about.title": "A little about<br />myself.",
+      "about.label": "02 / About me",
+      "about.title": " A little about<br />who I am.",
       "about.intro1":
-        "I became interested in <strong>Front-End Development</strong> and fell in love with the world of web development.",
+        "I'm Developed a passion for<strong> Front-End </strong>Development and fell in love with the world of web development.",
       "about.intro2":
-        "I believe that great digital experiences are built through curiosity, continuous learning and attention to detail.",
+        "I'm eager to keep learning, work hard, and continue growing along this journey.",
       "about.description1":
-        "I enjoy combining design and technology to create experiences that are both visually engaging and functional.",
+        "I'm constantly learning, exploring, and discovering new concepts across this field. I enjoy designing and building web pages, shaping layouts, and creating intuitive user interfaces (UI) and meaningful user experiences (UX).",
       "about.description2":
-        "My interests extend beyond web development into engineering, problem-solving and understanding how systems work.",
+        "My interests lie at the intersection of visual design, front-end development, creativity, and an engineering mindset. I enjoy thoughtful details, clean interfaces, and solving problems through design and code.",
       "about.skill1": "Front-End Development",
       "about.skill1.description": "HTML · CSS · JavaScript · React",
-      "about.skill2": "UI/UX Design",
+      "about.skill2": "UI / UX Design",
       "about.skill2.description": "Interface Design · User Experience",
       "about.skill3": "Mechanical Engineering",
       "about.skill3.description": "Engineering Principles · Analysis",
-      "about.skill4": "Systems Thinking",
-      "about.skill4.description": "Problem Solving · Creative Thinking",
-      "about.journey.label": "My journey",
+      "about.skill4": "Systems & Problem Solving",
+      "about.skill4.description": "Systems Thinking · Problem Solving",
+      "about.journey.label": " A JOURNEY IN PROGRESS",
       "about.journey.description":
-        "A continuous journey of learning, experimenting and building — driven by curiosity and the desire to turn ideas into meaningful experiences.",
+        "This is more than just a portfolio. It's a space where you can follow my journey, explore real-world projects, and see how my skills evolve over time. I'll be sharing my experiences, lessons learned, and discoveries along the way.",
 
       "experience.label": "Experience",
       "experience.title": "Learning, building<br />and moving forward.",
