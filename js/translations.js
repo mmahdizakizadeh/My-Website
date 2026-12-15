@@ -58,18 +58,18 @@
       "about.journey.description":
         "This is more than just a portfolio. It's a space where you can follow my journey, explore real-world projects, and see how my skills evolve over time. I'll be sharing my experiences, lessons learned, and discoveries along the way.",
 
-      "experience.label": "Experience",
+      "experience.label": " 03 / Experience",
       "experience.title": "Learning, building<br />and moving forward.",
       "experience.item1.title": "Front-End Development",
       "experience.item1.description":
-        "Exploring modern web technologies and building responsive, interactive user interfaces.",
+        "Building responsive interfaces and experimenting with interaction, animation and modern web design.",
       "experience.item2.title": "UI/UX Design",
       "experience.item2.description":
-        "Learning to create clear, accessible and thoughtful digital experiences.",
+        "Exploring UI design, personal websites, reusable components and visual systems.",
       "experience.item3.date": "Ongoing",
       "experience.item3.title": "Mechanical Engineering",
       "experience.item3.description":
-        "Developing an engineering mindset through technical learning, analysis and problem-solving.",
+        "Developing an engineering mindset through technical learning, analysis and problem-solving. <br> Mechanical Engineering Knowledge & Passion for Fluid Mechanics.",
 
       "projects.label": "Selected work",
       "projects.title": " Things I've<br />been building.",
