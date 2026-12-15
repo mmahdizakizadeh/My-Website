@@ -58,7 +58,7 @@
       "about.journey.description":
         "This is more than just a portfolio. It's a space where you can follow my journey, explore real-world projects, and see how my skills evolve over time. I'll be sharing my experiences, lessons learned, and discoveries along the way.",
 
-      "experience.label": "Experience",
+      "experience.label": " 03 / Experience",
       "experience.title": "Learning, building<br />and moving forward.",
       "experience.item1.title": "Front-End Development",
       "experience.item1.description":
