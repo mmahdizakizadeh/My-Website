@@ -131,6 +131,7 @@
 
       "contact.social": "Social media",
       "contact.linkedin": "LinkedIn profile",
+      "contact.emailTitle": "Send me an email",
 
       "footer.description": "Designed & built with intention.",
       "footer.back": "Back to top",
@@ -263,6 +264,7 @@
 
       "contact.social": "شبکه‌های اجتماعی",
       "contact.linkedin": "پروفایل لینکدین",
+      "contact.emailTitle": "ارسال ایمیل",
 
       "footer.description": "با هدف و دقت طراحی و ساخته شده است.",
       "footer.back": "بازگشت به بالا",
