@@ -1,23 +1,90 @@
+"use strict";
+
 const menuToggle = document.getElementById("menuToggle");
 const navMenu = document.getElementById("navMenu");
 const navLinks = document.querySelectorAll(".nav-menu a");
 const themeToggle = document.getElementById("themeToggle");
 const header = document.querySelector(".header");
+
 const prefersReducedMotion = window.matchMedia(
   "(prefers-reduced-motion: reduce)",
 ).matches;
 
+const uiLabels = {
+  en: {
+    menuOpen: "Open menu",
+    menuClose: "Close menu",
+    themeDark: "Switch to dark mode",
+    themeLight: "Switch to light mode",
+  },
+  fa: {
+    menuOpen: "باز کردن منو",
+    menuClose: "بستن منو",
+    themeDark: "فعال‌کردن حالت تاریک",
+    themeLight: "فعال‌کردن حالت روشن",
+  },
+};
+
+function getCurrentLabels() {
+  const language = document.documentElement.lang === "fa" ? "fa" : "en";
+  return uiLabels[language];
+}
+
+function updateControlLabels() {
+  const labels = getCurrentLabels();
+
+  if (menuToggle && navMenu) {
+    const isOpen = navMenu.classList.contains("active");
+
+    menuToggle.setAttribute(
+      "aria-label",
+      isOpen ? labels.menuClose : labels.menuOpen,
+    );
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+  }
+
+  if (themeToggle) {
+    const isDark = document.body.classList.contains("dark-mode");
+
+    themeToggle.setAttribute(
+      "aria-label",
+      isDark ? labels.themeLight : labels.themeDark,
+    );
+
+    themeToggle.setAttribute(
+      "title",
+      isDark ? labels.themeLight : labels.themeDark,
+    );
+
+    themeToggle.setAttribute("aria-pressed", String(isDark));
+  }
+}
+
+function getStoredValue(key) {
+  try {
+    return localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+function setStoredValue(key, value) {
+  try {
+    localStorage.setItem(key, value);
+  } catch {
+    return;
+  }
+}
+
 if (menuToggle && navMenu) {
   const closeMenu = () => {
     navMenu.classList.remove("active");
-    menuToggle.setAttribute("aria-expanded", "false");
-    menuToggle.setAttribute("aria-label", "Open navigation");
+    updateControlLabels();
   };
 
   const openMenu = () => {
     navMenu.classList.add("active");
-    menuToggle.setAttribute("aria-expanded", "true");
-    menuToggle.setAttribute("aria-label", "Close navigation");
+    updateControlLabels();
   };
 
   menuToggle.addEventListener("click", () => {
@@ -61,33 +128,26 @@ if (menuToggle && navMenu) {
 }
 
 if (themeToggle) {
-  const savedTheme = localStorage.getItem("theme");
+  const savedTheme = getStoredValue("theme");
 
   const setTheme = (isDark = false) => {
     document.body.classList.toggle("dark-mode", isDark);
-
-    themeToggle.setAttribute("aria-pressed", String(isDark));
-
-    themeToggle.setAttribute(
-      "aria-label",
-      isDark ? "Switch to light mode" : "Switch to dark mode",
-    );
+    updateControlLabels();
   };
 
-  if (savedTheme === "dark") {
-    setTheme(true);
-  } else {
-    setTheme(false);
-  }
+  setTheme(savedTheme === "dark");
 
   themeToggle.addEventListener("click", () => {
     const isDark = !document.body.classList.contains("dark-mode");
 
     setTheme(isDark);
-
-    localStorage.setItem("theme", isDark ? "dark" : "light");
+    setStoredValue("theme", isDark ? "dark" : "light");
   });
 }
+
+document.addEventListener("languagechange", updateControlLabels);
+
+updateControlLabels();
 
 if (header) {
   let lastScroll = window.scrollY;
