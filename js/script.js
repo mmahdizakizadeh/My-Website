@@ -4,6 +4,7 @@ const menuToggle = document.getElementById("menuToggle");
 const navMenu = document.getElementById("navMenu");
 const navLinks = document.querySelectorAll(".nav-menu a");
 const themeToggle = document.getElementById("themeToggle");
+const languageToggle = document.getElementById("languageToggle");
 const header = document.querySelector(".header");
 
 const prefersReducedMotion = window.matchMedia(
@@ -16,12 +17,16 @@ const uiLabels = {
     menuClose: "Close menu",
     themeDark: "Switch to dark mode",
     themeLight: "Switch to light mode",
+    languageSwitch: "Switch to Persian",
+    languageTitle: "Change language",
   },
   fa: {
     menuOpen: "باز کردن منو",
     menuClose: "بستن منو",
     themeDark: "فعال‌کردن حالت تاریک",
     themeLight: "فعال‌کردن حالت روشن",
+    languageSwitch: "تغییر زبان به انگلیسی",
+    languageTitle: "تغییر زبان",
   },
 };
 
@@ -35,28 +40,26 @@ function updateControlLabels() {
 
   if (menuToggle && navMenu) {
     const isOpen = navMenu.classList.contains("active");
+    const menuLabel = isOpen ? labels.menuClose : labels.menuOpen;
 
-    menuToggle.setAttribute(
-      "aria-label",
-      isOpen ? labels.menuClose : labels.menuOpen,
-    );
+    menuToggle.setAttribute("aria-label", menuLabel);
+    menuToggle.setAttribute("title", menuLabel);
     menuToggle.setAttribute("aria-expanded", String(isOpen));
   }
 
   if (themeToggle) {
     const isDark = document.body.classList.contains("dark-mode");
+    const themeLabel = isDark ? labels.themeLight : labels.themeDark;
 
-    themeToggle.setAttribute(
-      "aria-label",
-      isDark ? labels.themeLight : labels.themeDark,
-    );
-
-    themeToggle.setAttribute(
-      "title",
-      isDark ? labels.themeLight : labels.themeDark,
-    );
-
+    themeToggle.setAttribute("aria-label", themeLabel);
+    themeToggle.setAttribute("title", themeLabel);
     themeToggle.setAttribute("aria-pressed", String(isDark));
+  }
+
+  if (languageToggle) {
+    languageToggle.setAttribute("aria-label", labels.languageSwitch);
+
+    languageToggle.setAttribute("title", labels.languageTitle);
   }
 }
 
