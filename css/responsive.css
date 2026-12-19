@@ -176,10 +176,6 @@
     border-top: 1px solid var(--border);
   }
 
-  .about-detail:nth-child(n + 3) {
-    border-top: 1px solid var(--border);
-  }
-
   .about-journey {
     grid-template-columns: 1fr;
     gap: 18px;
