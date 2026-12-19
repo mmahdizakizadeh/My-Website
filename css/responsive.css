@@ -176,10 +176,6 @@
     border-top: 1px solid var(--border);
   }
 
-  .about-detail:nth-child(n + 3) {
-    border-top: 1px solid var(--border);
-  }
-
   .about-journey {
     grid-template-columns: 1fr;
     gap: 18px;
@@ -715,5 +711,142 @@
   .social-links a {
     font-size: 8px;
     letter-spacing: 0.05em;
+  }
+}
+
+html[dir="rtl"] .nav-menu a::after,
+html[dir="rtl"] .social-links a::after,
+html[dir="rtl"] .footer-back::after {
+  left: auto;
+  right: 0;
+}
+
+html[dir="rtl"] .simple-link {
+  margin-left: 0;
+  margin-right: 10px;
+}
+
+html[dir="rtl"] .simple-link span {
+  margin-left: 0;
+  margin-right: 8px;
+}
+
+html[dir="rtl"] .about-grid {
+  margin-left: 0;
+  margin-right: 40px;
+}
+
+html[dir="rtl"] .about-detail {
+  border-right: 0;
+  border-left: 1px solid var(--border);
+}
+
+html[dir="rtl"] .about-detail:first-child {
+  border-left: 0;
+  border-right: 1px solid var(--border);
+}
+
+html[dir="rtl"] .timeline {
+  margin-left: 0;
+  margin-right: 220px;
+}
+
+html[dir="rtl"] .project-image > span {
+  left: auto;
+  right: 22px;
+}
+
+html[dir="rtl"] .coordinates {
+  left: 0;
+  right: auto;
+}
+
+html[dir="rtl"] .hero-label {
+  left: 5%;
+  right: auto;
+}
+
+html[dir="rtl"] .article-arrow {
+  text-align: left;
+}
+
+html[dir="rtl"] .email-text {
+  direction: ltr;
+  text-align: right;
+}
+
+html[dir="rtl"] .email-arrow {
+  margin-left: 0;
+  margin-right: 20px;
+}
+
+@media (max-width: 850px) {
+  html[dir="rtl"] .about-grid {
+    margin-right: 0;
+  }
+
+  html[dir="rtl"] .timeline {
+    margin-right: 0;
+  }
+
+  html[dir="rtl"] .about-detail:nth-child(odd) {
+    border-left: 1px solid var(--border);
+    border-right: 1px solid var(--border);
+  }
+
+  html[dir="rtl"] .about-detail:nth-child(even) {
+    border-left: 0;
+    border-right: 0;
+  }
+
+  html[dir="rtl"] .about-detail:nth-child(3) {
+    border-left: 0;
+  }
+
+  html[dir="rtl"] .coordinates {
+    left: 5%;
+    right: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  html[dir="rtl"] .about-detail,
+  html[dir="rtl"] .about-detail:first-child,
+  html[dir="rtl"] .about-detail:nth-child(odd),
+  html[dir="rtl"] .about-detail:nth-child(even) {
+    border-left: 0;
+    border-right: 0;
+  }
+
+  html[dir="rtl"] .coordinates {
+    left: 2%;
+    right: auto;
+  }
+
+  html[dir="rtl"] .hero-label {
+    left: 2%;
+    right: auto;
+  }
+
+  html[dir="rtl"] .email-arrow {
+    margin-right: 10px;
+  }
+}
+
+@media (hover: hover) {
+  html[dir="rtl"] .project:hover .project-arrow {
+    transform: translate(-4px, -4px);
+  }
+
+  html[dir="rtl"] .article:hover {
+    transform: scale(0.95) translate(-5px, -5px);
+  }
+
+  html[dir="rtl"] .article:hover .article-arrow {
+    transform: scale(1.3) translate(-5px, -5px);
+  }
+
+  html[dir="rtl"] .email:hover .email-arrow {
+    transform: translate(-5px, -5px);
   }
 }

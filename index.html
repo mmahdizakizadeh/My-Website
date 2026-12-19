@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Mohammad Mahdi Zakizadeh — Front-End Developer and UI/UX Designer. Explore web development projects, design experiments, engineering interests,Mecanical and professional experience."
+      content="Mohammad Mahdi Zakizadeh — Front-End Developer and UI/UX Designer. Explore web development projects, design experiments, engineering interests, Mechanical Engineering and professional experience."
+      data-i18n-content="meta.description"
     />
     <meta name="author" content="Mohammad Mahdi Zakizadeh" />
     <meta name="robots" content="index, follow" />
@@ -37,8 +38,8 @@
       data-i18n-content="meta.ogDescription"
       content="Personal portfolio of Mohammad Mahdi Zakizadeh, a front-end developer, designer and mechanical engineer."
     />
-    <title>
-      Mohammad Mahdi Zakizadeh | Front-End Developer & Engineer & Designer
+    <title data-i18n="page.title">
+      MMahdi Zakizadeh — Front-End Developer, Engineer & Designer
     </title>
 
     <link
@@ -145,7 +146,13 @@
 
         <ul class="nav-menu" id="navMenu">
           <li>
-            <a href="#about" data-i18n="nav.about" title="About">About</a>
+            <a
+              href="#about"
+              data-i18n="nav.about"
+              data-i18n-title="nav.about"
+              title="About"
+              >About</a
+            >
           </li>
           <li>
             <a href="#experience" data-i18n="nav.experience">Experience</a>
@@ -157,9 +164,13 @@
             <a href="#articles" data-i18n="nav.articles">Articles</a>
           </li>
           <li>
-            <a href="#contact" title="Contact" data-i18n="nav.contact"
-              >Contact</a
-            >
+            <a
+              href="#contact"
+              title="Contact"
+              data-i18n="nav.contact"
+              data-i18n-title="nav.contact"
+              >Contact
+            </a>
           </li>
         </ul>
 
@@ -259,7 +270,8 @@
               href="#contact"
               class="simple-link"
               data-i18n="hero.button.contact"
-              title="talk to me"
+              data-i18n-title="hero.button.contact"
+              title="Let's talk"
             >
               Let's talk
               <span aria-hidden="true">→</span>
@@ -308,8 +320,8 @@
         <div class="about-grid">
           <div class="about-intro">
             <p data-i18n="about.intro1">
-              I'm Developed a passion for
-              <strong> Front-End </strong>Development and fell in love with the
+              I developed a passion for
+              <strong>Front-End Development</strong> and fell in love with the
               world of web development.
             </p>
             <p data-i18n="about.intro2">
@@ -359,9 +371,9 @@
           <li class="about-detail">
             <span class="about-detail-number">03</span>
             <div>
-              <h3 data-i18n="about.skill3">Mecanical Engineering</h3>
+              <h3 data-i18n="about.skill3">Mechanical Engineering</h3>
               <p data-i18n="about.skill3.description">
-                Engineering Principlce . Analysis
+                Engineering Principles · Analysis
               </p>
             </div>
           </li>
@@ -607,7 +619,8 @@
           <a
             href="mailto:m.mahdi.zakizadeh.1380@gmail.com"
             class="email"
-            title="My Email"
+            title="Send me an email"
+            data-i18n-title="contact.emailTitle"
           >
             <span class="email-number" aria-hidden="true">01</span>
             <span class="email-text">m.mahdi.zakizadeh.1380@gmail.com</span>
@@ -665,7 +678,9 @@
       <p data-i18n="footer.description">Designed & built with intention.</p>
 
       <a href="#top" class="footer-back" data-i18n="footer.back">
-        <span title="back to top" data-i18n-text>Back to top</span>
+        <span title="Back to top" data-i18n-text data-i18n-title="footer.back"
+          >Back to top</span
+        >
         <span class="footer-back-arrow" aria-hidden="true">↑</span>
       </a>
     </footer>
