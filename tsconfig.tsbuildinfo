@@ -1,1 +1,0 @@
-{"root":["./src/App.tsx","./src/main.tsx","./src/types.ts","./src/components/ErrorBoundary.tsx","./src/components/SiteComponents.tsx","./src/context/SiteContext.tsx","./src/data/translations.ts","./vite.config.ts"],"errors":true,"version":"5.8.3"}
