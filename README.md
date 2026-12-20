@@ -89,3 +89,15 @@ npm run audit
 - This folder is self-contained and does not import files from the sibling project.
 - Use `npm install` to resolve the package lock for the current npm registry environment. The included lockfile records the project dependency roots; npm must complete dependency resolution before `npm ci` can be used reliably.
 - The canonical URL and social links are inherited from the supplied source and should be updated if the production domain or profiles change.
+
+## Repository documentation
+
+- [Changelog](CHANGELOG.md) — notable changes by version.
+- [Contributing](CONTRIBUTING.md) — local setup, checks, and pull request guidance.
+- [Code of Conduct](CODE_OF_CONDUCT.md) — expectations for project collaboration.
+- [Security Policy](SECURITY.md) — how to report a potential vulnerability privately.
+- [Support](SUPPORT.md) — where to ask questions and report problems.
+- [License status](LICENSE) — current reuse and licensing status.
+- [Citation metadata](CITATION.cff) — machine-readable project citation information.
+
+GitHub contribution templates, dependency update settings, release-note categories, and code ownership rules are maintained in the `.github/` directory.
