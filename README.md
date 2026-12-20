@@ -1,6 +1,6 @@
-# MMahdi Zakizadeh — My-Website V4 (Original)
+# MMahdi Zakizadeh — My-Website V4 (Enhanced)
 
-A faithful React and TypeScript reconstruction of the supplied portfolio source.
+An expanded React and TypeScript portfolio based on the supplied original website.
 
 ## Overview
 
@@ -25,14 +25,14 @@ This is an independent Vite + React + TypeScript project. It uses the original p
 - Original SEO metadata, canonical URL, Open Graph and Twitter metadata, and Person / WebSite / WebPage structured data.
 - All fonts and the favicon are local assets.
 
-## Original fidelity
+## Enhanced features
 
-The page retains the source site's original section sequence, text, project and article cards, contact links, intentional `href="#"` placeholders, color variables, typography, responsive breakpoints, theme styles and interaction patterns. The original source CSS is retained as the styling foundation.
+Includes the original home page plus a visual skills overview, a project index with category filters and sorting, project detail routes, an article index and article detail routes. Detail pages clearly state where the supplied archive does not contain case-study or article body content instead of fabricating it. Query-based routes remain reloadable on static hosting.
 
 ## Project structure
 
 ```text
-original/
+enhanced/
 ├── index.html
 ├── package.json
 ├── package-lock.json
