@@ -1,9 +1,11 @@
 export const translations = {
-  "en": {
+  en: {
     "page.title": "MMahdi Zakizadeh — Front-End Developer, Engineer & Designer",
-    "meta.description": "Mohammad Mahdi Zakizadeh — Front-End Developer, UI/UX Designer and Mechanical Engineer. Explore my projects, experience, articles and ideas at the intersection of design, code and engineering.",
+    "meta.description":
+      "Mohammad Mahdi Zakizadeh — Front-End Developer, UI/UX Designer and Mechanical Engineer. Explore my projects, experience, articles and ideas at the intersection of design, code and engineering.",
     "meta.title": "MMahdi Zakizadeh — Front-End Developer, Engineer & Designer",
-    "meta.ogDescription": "The personal portfolio of Mohammad Mahdi Zakizadeh, Front-End Developer, UI/UX Designer and Mechanical Engineer.",
+    "meta.ogDescription":
+      "The personal portfolio of Mohammad Mahdi Zakizadeh, Front-End Developer, UI/UX Designer and Mechanical Engineer.",
     "nav.about": "About",
     "nav.experience": "Experience",
     "nav.work": "Work",
@@ -13,20 +15,28 @@ export const translations = {
     "nav.open": "Open menu",
     "hero.eyebrow": "Developer · Designer · Engineer",
     "hero.title": "Building <em>digital</em> experiences with purpose.",
-    "hero.description1": "I’m <b>Mohammad Mahdi Zakizadeh</b>, a passionate <b>Front-End Developer</b> who enjoys combining code, design and creativity. I have a strong interest in building interfaces, solving problems, exploring algorithms, and turning raw <b>ideas into real and engaging</b> digital experiences.",
-    "hero.description2": "Here you’ll find a collection of my ideas, creativity, <b>experiences and interests</b>— all shaped by my journey of learning, building, and experimenting. From <b>UI/UX Design</b> and creating meaningful digital experiences to approaching challenges with an <b>Engineering mindset</b> and turning ideas into practical solutions.",
-    "hero.description3": "For me, coding is more than writing lines of instructions; it is a <b>tool for creating something that can be seen</b>, felt and experienced.",
+    "hero.description1":
+      "I’m <b>Mohammad Mahdi Zakizadeh</b>, a passionate <b>Front-End Developer</b> who enjoys combining code, design and creativity. I have a strong interest in building interfaces, solving problems, exploring algorithms, and turning raw <b>ideas into real and engaging</b> digital experiences.",
+    "hero.description2":
+      "Here you’ll find a collection of my ideas, creativity, <b>experiences and interests</b>— all shaped by my journey of learning, building, and experimenting. From <b>UI/UX Design</b> and creating meaningful digital experiences to approaching challenges with an <b>Engineering mindset</b> and turning ideas into practical solutions.",
+    "hero.description3":
+      "For me, coding is more than writing lines of instructions; it is a <b>tool for creating something that can be seen</b>, felt and experienced.",
     "hero.button.work": "View my work",
     "hero.button.contact": "Let's talk",
     "hero.artLabel": "PERSONAL / 2026",
     "statement.label": "01 / Philosophy",
-    "statement.title": "Curiosity lives at the intersection of <span>design, code and engineering.</span>",
+    "statement.title":
+      "Curiosity lives at the intersection of <span>design, code and engineering.</span>",
     "about.label": "02 / About me",
     "about.title": "A little about<br />who I am.",
-    "about.intro1": "I developed a passion for <strong>Front-End Development</strong> and fell in love with the world of web development.",
-    "about.intro2": "I'm eager to keep learning, work hard, and continue growing along this journey.",
-    "about.description1": "I'm constantly learning, exploring, and discovering new concepts across this field. I enjoy designing and building web pages, shaping layouts, and creating intuitive user interfaces (UI) and meaningful user experiences (UX).",
-    "about.description2": "My interests lie at the intersection of visual design, front-end development, creativity, and an engineering mindset. I enjoy thoughtful details, clean interfaces, and solving problems through design and code.",
+    "about.intro1":
+      "I developed a passion for <strong>Front-End Development</strong> and fell in love with the world of web development.",
+    "about.intro2":
+      "I'm eager to keep learning, work hard, and continue growing along this journey.",
+    "about.description1":
+      "I'm constantly learning, exploring, and discovering new concepts across this field. I enjoy designing and building web pages, shaping layouts, and creating intuitive user interfaces (UI) and meaningful user experiences (UX).",
+    "about.description2":
+      "My interests lie at the intersection of visual design, front-end development, creativity, and an engineering mindset. I enjoy thoughtful details, clean interfaces, and solving problems through design and code.",
     "about.skill1": "Front-End Development",
     "about.skill1.description": "HTML · CSS · JavaScript · React",
     "about.skill2": "UI / UX Design",
@@ -36,16 +46,20 @@ export const translations = {
     "about.skill4": "Systems & Problem Solving",
     "about.skill4.description": "Systems Thinking · Problem Solving",
     "about.journey.label": "A JOURNEY IN PROGRESS",
-    "about.journey.description": "This is more than just a portfolio. It's a space where you can follow my journey, explore real-world projects, and see how my skills evolve over time. I'll be sharing my experiences, lessons learned, and discoveries along the way.",
+    "about.journey.description":
+      "This is more than just a portfolio. It's a space where you can follow my journey, explore real-world projects, and see how my skills evolve over time. I'll be sharing my experiences, lessons learned, and discoveries along the way.",
     "experience.label": "03 / Experience",
     "experience.title": "Learning, building<br />and moving forward.",
     "experience.item1.title": "Front-End Development",
-    "experience.item1.description": "Building responsive interfaces and experimenting with interaction, animation and modern web design.",
+    "experience.item1.description":
+      "Building responsive interfaces and experimenting with interaction, animation and modern web design.",
     "experience.item2.title": "UI/UX Design",
-    "experience.item2.description": "Exploring UI design, personal websites, reusable components and visual systems.",
+    "experience.item2.description":
+      "Exploring UI design, personal websites, reusable components and visual systems.",
     "experience.item3.date": "Ongoing",
     "experience.item3.title": "Mechanical Engineering",
-    "experience.item3.description": "Developing an engineering mindset through technical learning, analysis and problem-solving.<br />Mechanical Engineering Knowledge & Passion for Fluid Mechanics.",
+    "experience.item3.description":
+      "Developing an engineering mindset through technical learning, analysis and problem-solving.<br />Mechanical Engineering Knowledge & Passion for Fluid Mechanics.",
     "projects.label": "Selected work",
     "projects.title": "Things I've<br />been building.",
     "projects.item1.title": "Interactive Web",
@@ -87,11 +101,14 @@ export const translations = {
     "enhanced.back": "Back to portfolio",
     "enhanced.details": "Project details",
     "enhanced.articleDetails": "Article details",
-    "enhanced.sourceNote": "The supplied source archive includes this title and category, but does not contain a full project case study, screenshots, repository link or implementation notes. These details can be added when the project information is available.",
-    "enhanced.articleNote": "The supplied source archive includes this article title, category and publication date, but does not contain the article body. The full text can be added when it is available.",
+    "enhanced.sourceNote":
+      "The supplied source archive includes this title and category, but does not contain a full project case study, screenshots, repository link or implementation notes. These details can be added when the project information is available.",
+    "enhanced.articleNote":
+      "The supplied source archive includes this article title, category and publication date, but does not contain the article body. The full text can be added when it is available.",
     "enhanced.skillsLabel": "07 / Skills",
     "enhanced.skillsTitle": "A multidisciplinary<br />set of interests.",
-    "enhanced.skillsIntro": "A visual overview of the areas named in the original portfolio. No proficiency scores are assigned because the source does not provide verified skill levels.",
+    "enhanced.skillsIntro":
+      "A visual overview of the areas named in the original portfolio. No proficiency scores are assigned because the source does not provide verified skill levels.",
     "enhanced.skillFrontend": "Front-End Development",
     "enhanced.skillDesign": "UI / UX Design",
     "enhanced.skillEngineering": "Mechanical Engineering",
@@ -103,13 +120,15 @@ export const translations = {
     "enhanced.projectCategory": "Category",
     "enhanced.published": "Published",
     "enhanced.noResults": "No projects match this filter.",
-    "enhanced.home": "Home"
+    "enhanced.home": "Home",
   },
-  "fa": {
+  fa: {
     "page.title": "MMahdi Zakizadeh — توسعه‌دهنده فرانت‌اند، مهندس و طراح",
-    "meta.description": "محمدمهدی زکی‌زاده — توسعه‌دهنده فرانت‌اند، طراح UI/UX و مهندس مکانیک. با پروژه‌ها، تجربیات، مقالات و ایده‌های من در نقطه تلاقی طراحی، کدنویسی و مهندسی آشنا شوید.",
+    "meta.description":
+      "محمدمهدی زکی‌زاده — توسعه‌دهنده فرانت‌اند، طراح UI/UX و مهندس مکانیک. با پروژه‌ها، تجربیات، مقالات و ایده‌های من در نقطه تلاقی طراحی، کدنویسی و مهندسی آشنا شوید.",
     "meta.title": "MMahdi Zakizadeh — توسعه‌دهنده فرانت‌اند، مهندس و طراح",
-    "meta.ogDescription": "پورتفولیو شخصی محمدمهدی زکی‌زاده، توسعه‌دهنده فرانت‌اند، طراح UI/UX و مهندس مکانیک.",
+    "meta.ogDescription":
+      "پورتفولیو شخصی محمدمهدی زکی‌زاده، توسعه‌دهنده فرانت‌اند، طراح UI/UX و مهندس مکانیک.",
     "nav.about": "درباره من",
     "nav.experience": "سوابق",
     "nav.work": "پروژه‌ها",
@@ -119,20 +138,28 @@ export const translations = {
     "nav.open": "باز کردن منو",
     "hero.eyebrow": "توسعه‌دهنده · طراح · مهندس",
     "hero.title": "خلق تجربه‌های <em>دیجیتال</em> هدفمند.",
-    "hero.description1": "من <b>محمدمهدی زکی‌زاده</b> هستم؛ یک <b>توسعه‌دهنده فرانت‌اند</b> که از ترکیب کدنویسی، طراحی و خلاقیت لذت می‌برد. به ساخت رابط‌های کاربری، حل مسئله، بررسی الگوریتم‌ها و تبدیل <b>ایده‌ها به تجربه‌هایی واقعی و جذاب</b> علاقه‌مندم.",
-    "hero.description2": "اینجا مجموعه‌ای از ایده‌ها، خلاقیت‌ها، <b>تجربه‌ها و علاقه‌مندی‌های من</b> را پیدا می‌کنید؛ چیزهایی که در مسیر یادگیری، ساختن و تجربه‌کردن شکل گرفته‌اند. از <b>طراحی UI/UX</b> و خلق تجربه‌های دیجیتال معنادار تا روبه‌روشدن با چالش‌ها با <b>نگرش مهندسی</b> و تبدیل ایده‌ها به راهکارهای کاربردی.",
-    "hero.description3": "برای من، کدنویسی فقط نوشتن چند خط دستور نیست؛ بلکه <b>ابزاری برای خلق چیزی است که می‌توان آن را دید</b>، احساس کرد و تجربه کرد.",
+    "hero.description1":
+      "من <b>محمدمهدی زکی‌زاده</b> هستم؛ یک <b>توسعه‌دهنده فرانت‌اند</b> که از ترکیب کدنویسی، طراحی و خلاقیت لذت می‌برد. به ساخت رابط‌های کاربری، حل مسئله، بررسی الگوریتم‌ها و تبدیل <b>ایده‌ها به تجربه‌هایی واقعی و جذاب</b> علاقه‌مندم.",
+    "hero.description2":
+      "اینجا مجموعه‌ای از ایده‌ها، خلاقیت‌ها، <b>تجربه‌ها و علاقه‌مندی‌های من</b> را پیدا می‌کنید؛ چیزهایی که در مسیر یادگیری، ساختن و تجربه‌کردن شکل گرفته‌اند. از <b>طراحی UI/UX</b> و خلق تجربه‌های دیجیتال معنادار تا روبه‌روشدن با چالش‌ها با <b>نگرش مهندسی</b> و تبدیل ایده‌ها به راهکارهای کاربردی.",
+    "hero.description3":
+      "برای من، کدنویسی فقط نوشتن چند خط دستور نیست؛ بلکه <b>ابزاری برای خلق چیزی است که می‌توان آن را دید</b>، احساس کرد و تجربه کرد.",
     "hero.button.work": "مشاهده پروژه‌ها",
     "hero.button.contact": "ارتباط با من",
     "hero.artLabel": "شخصی / 2026",
     "statement.label": "۰۱ / فلسفه",
-    "statement.title": "کنجکاوی در نقطه تلاقی <span>طراحی، کدنویسی و مهندسی</span> شکل می‌گیرد.",
+    "statement.title":
+      "کنجکاوی در نقطه تلاقی <span>طراحی، کدنویسی و مهندسی</span> شکل می‌گیرد.",
     "about.label": "۰۲ / درباره من",
     "about.title": "کمی درباره<br />من.",
-    "about.intro1": "به <strong>توسعه فرانت‌اند</strong> علاقه‌مند شدم و به دنیای توسعه وب دل بستم.",
-    "about.intro2": "همیشه مشتاق یادگیری، تلاش و پیشرفت در مسیر توسعه وب و طراحی تجربه‌های دیجیتال هستم.",
-    "about.description1": "به یادگیری و کشف مفاهیم جدید در این حوزه علاقه دارم. از طراحی و ساخت صفحات وب، شکل‌دادن به چیدمان‌ها و ایجاد رابط‌های کاربری ساده و تجربه‌های کاربری معنادار لذت می‌برم.",
-    "about.description2": "علاقه‌مندی‌های من در نقطه تلاقی طراحی بصری، توسعه فرانت‌اند، خلاقیت و نگرش مهندسی قرار دارند. به جزئیات دقیق، رابط‌های کاربری منظم و حل مسئله از طریق طراحی و کدنویسی اهمیت می‌دهم.",
+    "about.intro1":
+      "به <strong>توسعه فرانت‌اند</strong> علاقه‌مند شدم و به دنیای توسعه وب دل بستم.",
+    "about.intro2":
+      "همیشه مشتاق یادگیری، تلاش و پیشرفت در مسیر توسعه وب و طراحی تجربه‌های دیجیتال هستم.",
+    "about.description1":
+      "به یادگیری و کشف مفاهیم جدید در این حوزه علاقه دارم. از طراحی و ساخت صفحات وب، شکل‌دادن به چیدمان‌ها و ایجاد رابط‌های کاربری ساده و تجربه‌های کاربری معنادار لذت می‌برم.",
+    "about.description2":
+      "علاقه‌مندی‌های من در نقطه تلاقی طراحی بصری، توسعه فرانت‌اند، خلاقیت و نگرش مهندسی قرار دارند. به جزئیات دقیق، رابط‌های کاربری منظم و حل مسئله از طریق طراحی و کدنویسی اهمیت می‌دهم.",
     "about.skill1": "توسعه فرانت‌اند",
     "about.skill1.description": "HTML · CSS · JavaScript · React",
     "about.skill2": "طراحی UI / UX",
@@ -142,16 +169,20 @@ export const translations = {
     "about.skill4": "سیستم‌ها و حل مسئله",
     "about.skill4.description": "تفکر سیستمی · حل مسئله",
     "about.journey.label": "مسیر من",
-    "about.journey.description": "این وب‌سایت چیزی فراتر از یک پورتفولیو است؛ فضایی است تا مسیر من را دنبال کنید، پروژه‌های واقعی را ببینید و روند رشد مهارت‌هایم را در گذر زمان دنبال کنید. در این مسیر، تجربه‌ها، آموخته‌ها و کشفیاتم را به اشتراک خواهم گذاشت.",
+    "about.journey.description":
+      "این وب‌سایت چیزی فراتر از یک پورتفولیو است؛ فضایی است تا مسیر من را دنبال کنید، پروژه‌های واقعی را ببینید و روند رشد مهارت‌هایم را در گذر زمان دنبال کنید. در این مسیر، تجربه‌ها، آموخته‌ها و کشفیاتم را به اشتراک خواهم گذاشت.",
     "experience.label": "۰۳ / سوابق",
     "experience.title": "در حال یادگیری،<br />ساختن و پیشرفت.",
     "experience.item1.title": "توسعه فرانت‌اند",
-    "experience.item1.description": "ساخت رابط‌های کاربری واکنش‌گرا و تجربه‌کردن تعامل، انیمیشن و طراحی مدرن وب.",
+    "experience.item1.description":
+      "ساخت رابط‌های کاربری واکنش‌گرا و تجربه‌کردن تعامل، انیمیشن و طراحی مدرن وب.",
     "experience.item2.title": "طراحی UI/UX",
-    "experience.item2.description": "بررسی طراحی رابط کاربری، وب‌سایت‌های شخصی، کامپوننت‌های قابل استفاده مجدد و سیستم‌های بصری.",
+    "experience.item2.description":
+      "بررسی طراحی رابط کاربری، وب‌سایت‌های شخصی، کامپوننت‌های قابل استفاده مجدد و سیستم‌های بصری.",
     "experience.item3.date": "ادامه‌دار",
     "experience.item3.title": "مهندسی مکانیک",
-    "experience.item3.description": "با یادگیری مباحث فنی، تحلیل و حل مسئله در حال پرورش نگرش مهندسی هستم.<br />دانش مهندسی مکانیک و علاقه‌مندی به مکانیک سیالات.",
+    "experience.item3.description":
+      "با یادگیری مباحث فنی، تحلیل و حل مسئله در حال پرورش نگرش مهندسی هستم.<br />دانش مهندسی مکانیک و علاقه‌مندی به مکانیک سیالات.",
     "projects.label": "پروژه‌های منتخب",
     "projects.title": "چیزهایی که<br />در حال ساختشان هستم.",
     "projects.item1.title": "وب تعاملی",
@@ -193,11 +224,14 @@ export const translations = {
     "enhanced.back": "بازگشت به پورتفولیو",
     "enhanced.details": "جزئیات پروژه",
     "enhanced.articleDetails": "جزئیات مقاله",
-    "enhanced.sourceNote": "در آرشیو ارسالی فقط عنوان و دسته‌بندی این پروژه وجود دارد و شرح کامل، تصاویر، لینک مخزن یا جزئیات پیاده‌سازی ارائه نشده است. پس از در دسترس بودن اطلاعات پروژه می‌توان این بخش را تکمیل کرد.",
-    "enhanced.articleNote": "در آرشیو ارسالی فقط عنوان، دسته‌بندی و تاریخ انتشار این مقاله وجود دارد و متن کامل مقاله ارائه نشده است. پس از در دسترس بودن متن، این بخش قابل تکمیل است.",
+    "enhanced.sourceNote":
+      "در آرشیو ارسالی فقط عنوان و دسته‌بندی این پروژه وجود دارد و شرح کامل، تصاویر، لینک مخزن یا جزئیات پیاده‌سازی ارائه نشده است. پس از در دسترس بودن اطلاعات پروژه می‌توان این بخش را تکمیل کرد.",
+    "enhanced.articleNote":
+      "در آرشیو ارسالی فقط عنوان، دسته‌بندی و تاریخ انتشار این مقاله وجود دارد و متن کامل مقاله ارائه نشده است. پس از در دسترس بودن متن، این بخش قابل تکمیل است.",
     "enhanced.skillsLabel": "۰۷ / مهارت‌ها",
     "enhanced.skillsTitle": "مجموعه‌ای از<br />علاقه‌مندی‌های چندرشته‌ای.",
-    "enhanced.skillsIntro": "نمایی بصری از حوزه‌هایی که در پورتفولیوی اصلی نام برده شده‌اند. چون سطح مهارت تأییدشده‌ای در منبع وجود ندارد، امتیاز یا درصدی نمایش داده نمی‌شود.",
+    "enhanced.skillsIntro":
+      "نمایی بصری از حوزه‌هایی که در پورتفولیوی اصلی نام برده شده‌اند. چون سطح مهارت تأییدشده‌ای در منبع وجود ندارد، امتیاز یا درصدی نمایش داده نمی‌شود.",
     "enhanced.skillFrontend": "توسعه فرانت‌اند",
     "enhanced.skillDesign": "طراحی UI / UX",
     "enhanced.skillEngineering": "مهندسی مکانیک",
@@ -209,6 +243,6 @@ export const translations = {
     "enhanced.projectCategory": "دسته‌بندی",
     "enhanced.published": "تاریخ انتشار",
     "enhanced.noResults": "پروژه‌ای با این فیلتر پیدا نشد.",
-    "enhanced.home": "صفحه اصلی"
-  }
+    "enhanced.home": "صفحه اصلی",
+  },
 } as const;

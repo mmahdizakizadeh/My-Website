@@ -16,7 +16,12 @@ export class ErrorBoundary extends Component<Props, State> {
 
   render() {
     if (this.state.hasError) {
-      return <main className="container error-state"><h1>Something went wrong.</h1><p>Please refresh the page to try again.</p></main>;
+      return (
+        <main className="container error-state">
+          <h1>Something went wrong.</h1>
+          <p>Please refresh the page to try again.</p>
+        </main>
+      );
     }
     return this.props.children;
   }
