@@ -1,4 +1,12 @@
-import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useMemo,
+  useState,
+  type ReactNode,
+} from "react";
 import { translations } from "../data/translations";
 import type { Language, Theme } from "../types";
 
@@ -30,26 +38,43 @@ function writeStorage(key: string, value: string): void {
 }
 
 export function SiteProvider({ children }: { children: ReactNode }) {
-  const [language, setLanguageState] = useState<Language>(() => readStorage("preferred-language") === "fa" ? "fa" : "en");
-  const [theme, setTheme] = useState<Theme>(() => readStorage("theme") === "dark" ? "dark" : "light");
+  const [language, setLanguageState] = useState<Language>(() =>
+    readStorage("preferred-language") === "fa" ? "fa" : "en",
+  );
+  const [theme, setTheme] = useState<Theme>(() =>
+    readStorage("theme") === "dark" ? "dark" : "light",
+  );
 
   const setLanguage = useCallback((next: Language) => {
     setLanguageState(next);
     writeStorage("preferred-language", next);
   }, []);
 
-  const toggleLanguage = useCallback(() => setLanguage(language === "en" ? "fa" : "en"), [language]);
-  const toggleTheme = useCallback(() => setTheme(current => {
-    const next = current === "light" ? "dark" : "light";
-    writeStorage("theme", next);
-    return next;
-  }), []);
+  const toggleLanguage = useCallback(
+    () => setLanguage(language === "en" ? "fa" : "en"),
+    [language],
+  );
+  const toggleTheme = useCallback(
+    () =>
+      setTheme((current) => {
+        const next = current === "light" ? "dark" : "light";
+        writeStorage("theme", next);
+        return next;
+      }),
+    [],
+  );
 
-  const t = useCallback((key: string) => {
-    const current = translations[language] as unknown as Record<string, string>;
-    const fallback = translations.en as unknown as Record<string, string>;
-    return current[key] ?? fallback[key] ?? key;
-  }, [language]);
+  const t = useCallback(
+    (key: string) => {
+      const current = translations[language] as unknown as Record<
+        string,
+        string
+      >;
+      const fallback = translations.en as unknown as Record<string, string>;
+      return current[key] ?? fallback[key] ?? key;
+    },
+    [language],
+  );
 
   useEffect(() => {
     document.documentElement.lang = language;
@@ -58,22 +83,43 @@ export function SiteProvider({ children }: { children: ReactNode }) {
     document.documentElement.dataset.theme = theme;
     document.documentElement.dataset.language = language;
     const routeParams = new URLSearchParams(window.location.search);
-    if (!routeParams.has("project") && !routeParams.has("article") && !routeParams.has("view")) document.title = t("page.title");
-    const description = document.querySelector<HTMLMetaElement>('meta[name="description"]');
+    if (
+      !routeParams.has("project") &&
+      !routeParams.has("article") &&
+      !routeParams.has("view")
+    )
+      document.title = t("page.title");
+    const description = document.querySelector<HTMLMetaElement>(
+      'meta[name="description"]',
+    );
     if (description) description.content = t("meta.description");
-    const ogDescription = document.querySelector<HTMLMetaElement>('meta[property="og:description"]');
+    const ogDescription = document.querySelector<HTMLMetaElement>(
+      'meta[property="og:description"]',
+    );
     if (ogDescription) ogDescription.content = t("meta.ogDescription");
-    const ogLocale = document.querySelector<HTMLMetaElement>('meta[property="og:locale"]');
+    const ogLocale = document.querySelector<HTMLMetaElement>(
+      'meta[property="og:locale"]',
+    );
     if (ogLocale) ogLocale.content = language === "fa" ? "fa_IR" : "en_US";
-    const ogTitle = document.querySelector<HTMLMetaElement>('meta[property="og:title"]');
+    const ogTitle = document.querySelector<HTMLMetaElement>(
+      'meta[property="og:title"]',
+    );
     if (ogTitle) ogTitle.content = t("meta.title");
-    const twitterTitle = document.querySelector<HTMLMetaElement>('meta[name="twitter:title"]');
+    const twitterTitle = document.querySelector<HTMLMetaElement>(
+      'meta[name="twitter:title"]',
+    );
     if (twitterTitle) twitterTitle.content = t("meta.title");
-    const twitterDescription = document.querySelector<HTMLMetaElement>('meta[name="twitter:description"]');
-    if (twitterDescription) twitterDescription.content = t("meta.ogDescription");
+    const twitterDescription = document.querySelector<HTMLMetaElement>(
+      'meta[name="twitter:description"]',
+    );
+    if (twitterDescription)
+      twitterDescription.content = t("meta.ogDescription");
   }, [language, theme, t]);
 
-  const value = useMemo(() => ({ language, theme, setLanguage, toggleLanguage, toggleTheme, t }), [language, theme, setLanguage, toggleLanguage, toggleTheme, t]);
+  const value = useMemo(
+    () => ({ language, theme, setLanguage, toggleLanguage, toggleTheme, t }),
+    [language, theme, setLanguage, toggleLanguage, toggleTheme, t],
+  );
   return <SiteContext.Provider value={value}>{children}</SiteContext.Provider>;
 }
 
