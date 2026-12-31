@@ -506,8 +506,11 @@ export function Contact() {
               </a>
             </li>
             <li>
-              <a href="#" aria-label={t("contact.linkedin")}>
-                LinkedIn
+              <a
+                href="https://x.com/Mmahdi__Zk"
+                aria-label={t("contact.linkedin")}
+              >
+                Twitter
               </a>
             </li>
             <li>
